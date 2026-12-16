@@ -1,0 +1,66 @@
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+*.tsbuildinfo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Runtime data
+*.pid
+*.seed
+*.pid.lock
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+
+# Security-sensitive files
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+private-keys/
+
+# Temporary files
+tmp/
+temp/
+.cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE configuration
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Test artifacts
+.nyc_output/
+playwright-report/
+test-results/
+
+# Deployment artifacts
+.vercel/
+.netlify/
+
+# Local development overrides
+*.local
